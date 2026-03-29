@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akash Varma Ruduraju | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0a0f1c;
+  --bg2:#111827;
+  --accent:#6366f1;
+  --accent2:#8b5cf6;
+  --text:#e5e7eb;
+  --muted:#94a3b8;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Outfit',sans-serif;
+  background:linear-gradient(135deg,var(--bg),var(--bg2));
+  color:var(--text);
+}
+
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  padding:25px 60px;
+  position:fixed;
+  width:100%;
+  backdrop-filter:blur(15px);
+}
+
+.logo{
+  font-weight:700;
+  font-size:22px;
+  letter-spacing:2px;
+  background:linear-gradient(90deg,var(--accent),var(--accent2));
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:120px 60px;
+  flex-wrap:wrap;
+}
+
+.hero-text{
+  max-width:550px;
+}
+
+.hero-text h1{
+  font-size:52px;
+}
+
+.hero-text span{
+  background:linear-gradient(90deg,var(--accent),var(--accent2));
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+.typing{
+  margin-top:15px;
+  font-family:'JetBrains Mono', monospace;
+  color:var(--muted);
+}
+
+.btn{
+  display:inline-block;
+  margin-top:30px;
+  padding:14px 28px;
+  border-radius:12px;
+  background:linear-gradient(90deg,var(--accent),var(--accent2));
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:scale(1.05);
+}
+
+
+.logo-circle{
+  width:220px;
+  height:220px;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:70px;
+  font-weight:700;
+  background:linear-gradient(135deg,var(--accent),var(--accent2));
+  box-shadow:0 0 60px rgba(99,102,241,0.4);
+  animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-15px);}
+}
+
+
+.section{
+  padding:80px 60px;
+}
+
+.section h2{
+  margin-bottom:30px;
+}
+
+.contact-box{
+  max-width:600px;
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(20px);
+  padding:30px;
+  border-radius:20px;
+}
+
+.contact-item{
+  display:flex;
+  justify-content:space-between;
+  padding:12px 0;
+  border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+.contact-item:last-child{
+  border:none;
+}
+
+.contact-item a{
+  color:var(--text);
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.contact-item a:hover{
+  color:#a5b4fc;
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  color:var(--muted);
+}
+
+@media(max-width:768px){
+  .hero{
+    flex-direction:column;
+    text-align:center;
+    gap:40px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">AV</div>
+</nav>
+
+<section class="hero">
+
+  <div class="hero-text">
+    <h1>Hi, I'm <span>Akash Varma Ruduraju</span></h1>
+    <div class="typing" id="typing"></div>
+    <a href="#contact" class="btn">Contact</a>
+  </div>
+
+  <div class="logo-circle">
+    AV
+  </div>
+
+</section>
+
+
+<section id="contact" class="section">
+
+  <h2>Contact Details</h2>
+
+  <div class="contact-box">
+
+    <div class="contact-item">
+      <span>Phone</span>
+      <span>9441328675</span>
+    </div>
+
+    <div class="contact-item">
+      <span>Instagram</span>
+      <a href="https://instagram.com/akash___varma18" target="_blank">
+        @akash___varma18
+      </a>
+    </div>
+
+    <div class="contact-item">
+      <span>GitHub</span>
+      <a href="https://github.com/Akashvarma-18" target="_blank">
+        Akashvarma-18
+      </a>
+    </div>
+
+    <div class="contact-item">
+      <span>LinkedIn</span>
+      <a href="https://www.linkedin.com/in/akash-varma-rudraraju-633b2b392/?skipRedirect=true" target="_blank">
+        Akash Varma Rudraraju
+      </a>
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+© 2026 Akash Varma Ruduraju
+</footer>
+
+<script>
+const text = "Integrated M.Tech CSE (AI & ML) | CSE Student";
+let i = 0;
+
+function typing(){
+  if(i < text.length){
+    document.getElementById("typing").innerHTML += text.charAt(i);
+    i++;
+    setTimeout(typing,40);
+  }
+}
+typing();
+</script>
+
+</body>
+</html>
